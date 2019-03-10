@@ -1,6 +1,6 @@
 本項目はMUCOM88 Ver.1.5(MUSICLALF Ver.1.0)、及びMUCOM88 Ver.1.7(MUSICLALF Ver.1.2)についてまとめた情報です。
 
-初期化されないMMLコマンドの情報については「[MUCOM88 各MMLコマンドの初期値・補足情報](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E5%90%84MML%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%88%9D%E6%9C%9F%E5%80%A4%E3%83%BB%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1)」のページをご参照下さい。
+初期化されないMMLコマンドの情報については「[MUCOM88 各MMLコマンドの初期値・補足情報](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E5%90%84MML%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%88%9D%E6%9C%9F%E5%80%A4%E3%83%BB%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1)」のページを参照下さい。
 
 ### 目次
 * [ ■「%」：音長をクロック値で指定する場合の制限](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E3%83%90%E3%82%B0%E3%83%BB%E5%88%B6%E9%99%90%E3%83%BB%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1#%E9%9F%B3%E9%95%B7%E3%82%92%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E5%80%A4%E3%81%A7%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E5%88%B6%E9%99%90)
@@ -170,6 +170,9 @@
 |制限|ADPCMパートでの指定可能範囲は-4～251だが、vm0(デフォルト)の時は246～251の範囲は使用できない。|
 |違反時|v-4(音量0)と等価になる。|
 |例|「vm0 v245」… OK<br>「vm0 v246」… NG<br>「vm1 v246」… OK<br>「vm1 v251」… OK<br>「vm1 v252」… NG|
+
+※ボリュームコマンドの指定可能範囲の詳細については「[MUCOM88 音量テーブル一覧](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E9%9F%B3%E9%87%8F%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%B8%80%E8%A6%A7)」を参照下さい。
+<br>
 <br>
 
 ### ■「t」「T」：テンポコマンドの制限
