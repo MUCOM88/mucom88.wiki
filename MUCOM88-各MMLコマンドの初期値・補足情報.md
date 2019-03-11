@@ -17,7 +17,7 @@
 |p|FM:3<br>ADPCM:3<br>RHYTHM:初期化されない|[FM][ADPCM][RHYTHM]<br>★RHYTHMの場合は意図せず直前に再生した曲の影響を受けやすいので注意。|
 |l|24クロック分<br>(例:C128ならl8.、C96ならl4)|[FM][SSG][ADPCM][RHYTHM]<br>付点も指定可。|
 |%|24|[FM][SSG][ADPCM][RHYTHM]|
-|D|0|[FM][SSG][ADPCM][RHYTHM]<br>FMはF-Num値(0～2047)に直接作用、Block値(0～7)は変化しない。<br>SSGはFP値(4095～0)に直接作用、オクターブがo1から1上がる毎にFP値に対する変化量は半分になる。<br>ADPCMはDELTA-N値(0～65535)に直接作用。<br>※本当の指定可能範囲<br>　-65535～65535|
+|D|0|[FM][SSG][ADPCM]<br>FMはF-Num値(0～2047)に直接作用、Block値(0～7)は変化しない。<br>SSGはFP値(4095～0)に直接作用、オクターブがo1から1上がる毎にFP値に対する変化量は半分になる。<br>ADPCMはDELTA-N値(0～65535)に直接作用。<br>※本当の指定可能範囲<br>　-65535～65535|
 |K|0|[FM][SSG][ADPCM]<br>内部的には各音符の音程パラメータに作用する。|
 |V|0|[FM][SSG][ADPCM][RHYTHM]<br>内部的にはvコマンドの値に作用する。(単独では意味を成さない。)<br>RHYTHMはvコマンドの全体音量に対して作用する。|
 |k|0|[FM][SSG][ADPCM][RHYTHM]|
