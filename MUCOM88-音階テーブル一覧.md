@@ -3,8 +3,7 @@
 ## 音階テーブル一覧
 
 ### ■FM音源 (音階 → Block/F-Num)
-
-https://docs.google.com/spreadsheets/d/e/2PACX-1vSsI6thBo7mIrm873ltQEAX3EPLaax9HyoQ9OU1EuXddICQsx4FVQAjZNGQYpZL7c-3ubQTcreqGEiT/pubhtml?gid=2081523762&single=true
+[MUCOM88 音階テーブル(FM音源)](https://docs.google.com/spreadsheets/d/e/2PACX-1vSsI6thBo7mIrm873ltQEAX3EPLaax9HyoQ9OU1EuXddICQsx4FVQAjZNGQYpZL7c-3ubQTcreqGEiT/pubhtml?gid=2081523762&single=true)
 
 
 ### ■SSG音源 (音階 → FP)
