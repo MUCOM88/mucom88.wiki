@@ -4,7 +4,7 @@
 
 - 各テーブルの黄色のセルは該当の音階で標準的に使用される内容です。<br>
 - 各テーブルのグレーのセルは使用できない領域です。<br>
-- ADPCM音源のNote No.割り当ては便宜的なものです。基本となる音程は再生周波数16KHzのo1cです。
+- ADPCM音源の音階割り当ては便宜的なものです。基本となる音程は再生周波数16KHzのo1cです。
 
 ### ■FM音源 (音階 → Block/F-Num)
 - [MUCOM88 音階テーブル(FM音源)](https://docs.google.com/spreadsheets/d/e/2PACX-1vSsI6thBo7mIrm873ltQEAX3EPLaax9HyoQ9OU1EuXddICQsx4FVQAjZNGQYpZL7c-3ubQTcreqGEiT/pubhtml?gid=2081523762&single=true)
