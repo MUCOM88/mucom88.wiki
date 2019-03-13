@@ -1,6 +1,6 @@
 本項目はMUCOM88 Ver.1.5(MUSICLALF Ver.1.0)、及びMUCOM88 Ver.1.7(MUSICLALF Ver.1.2)についてまとめた情報です。
 
-## 音程テーブル一覧
+## 音階テーブル一覧
 
 ### ■FM音源 (音階 → Block/F-Num)
 
