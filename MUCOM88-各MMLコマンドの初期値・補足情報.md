@@ -24,7 +24,7 @@ OPEN MUCOM88公式の[MMLリファレンス](https://github.com/onitama/mucom88/
 |[...]n|-|[FM][SSG][ADPCM][RHYTHM]<br>ループ回数の指定可能範囲は1～256。|
 |K|0|[FM][SSG][ADPCM]<br>内部的には各音符の音程パラメータに作用する。|
 |V|0|[FM][SSG][ADPCM][RHYTHM]<br>内部的にはvコマンドの値に作用する。(単独では意味を成さない。)<br>RHYTHMはvコマンドの全体音量に対して作用する。|
-|k|0|[FM][SSG][ADPCM][RHYTHM]<br>(MUCOM88 V1.7のみ)|
+|k|0|[FM][SSG][ADPCM][RHYTHM]<br>(MUCOM88 V1.7のみ)<br>内部的には各音符の音程パラメータに作用する。|
 |s|0|[FM][SSG][ADPCM][RHYTHM]<br>(MUCOM88 V1.7のみ)|
 |H|初期化されない|[FM]<br>★意図せず直前に再生した曲の影響を受けやすいので注意。|
 |R|0|[FM][SSG]<br>キーオフ時、キーオフの代わりに以下の計算式の音量に設定して発音を続ける。<br>FMの場合:int((現在の音量+リバーブ値+4)/2)-4<br>SSGの場合:int((現在の音量+リバーブ値)/2)
