@@ -3,7 +3,7 @@
 
 ### 各MMLコマンドの初期値・補足情報
 
-OPEN MUCOM88公式の[MMLリファレンス](https://github.com/onitama/mucom88/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)に対する補足情報になります。
+OPEN MUCOM88公式の[MMLリファレンス](https://github.com/onitama/mucom88/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)を補う事を目的してまとめた情報になります。
 
 ※初期化されないコマンドは未記述の場合、直前に再生した曲のパラメータを引き継いでしまうので注意が必要。
 
