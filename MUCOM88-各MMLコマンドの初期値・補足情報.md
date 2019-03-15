@@ -10,11 +10,11 @@ OPEN MUCOM88公式の「[MMLリファレンス](https://github.com/onitama/mucom
 |コマンド|未記述時の初期値|コマンドの使用可能パート・補足|
 |:-|:-|:-|
 |C|128|[FM][SSG][ADPCM][RHYTHM]<br>内部的には各音符の音長パラメータに作用する。<br>※指定可能範囲<br>　0～255|
-|t|初期化されない|[FM][SSG][ADPCM][RHYTHM]<br>実質的に設定必須。(もしくはTコマンドを指定)<br>内部的にはyコマンド(y38,n)に変換されている。<br>SSGパートへの記述は制限がある。|
+|t|初期化されない|[FM][SSG][ADPCM][RHYTHM]<br>実質的に設定必須。(もしくはTコマンドを指定)<br>内部的にはyコマンド(y38,n)に変換されている。<br>SSGパートへの記述は制限がある。※指定可能範囲<br>　0～255|
 |T|初期化されない|[FM][SSG][ADPCM][RHYTHM]<br>実質的に設定必須。(もしくはtコマンドを指定)<br>内部的にはCの値に基づいてタイマーBの値を算出してyコマンド(y38,タイマーB値)に変換されている。<br>SSGパートへの記述は制限がある。|
 |@|-|[FM][SSG][ADPCM][RHYTHM]<br>設定必須。(もしくはEコマンドを指定(SSGの場合))|
 |o|6|[FM][SSG][ADPCM]<br>内部的には各音符の音程パラメータに作用する。|
-|v|FM:-4<br>SSG:0<br>ADPCM:-4<br>RHYTHM:全体音量は初期化されない、個別音量は全て0|[FM][SSG][ADPCM][RHYTHM]<br>実質的に設定必須。<br>ADPCMはタイ・スラーの途中では変化させられない。<br>※指定可能範囲<br>　FM:-4～15 (Total Level=54～2)<br>　ADPCM:-4～251 (Level Control=0～255)<br>|
+|v|FM:-4<br>SSG:0<br>ADPCM:-4<br>RHYTHM:全体音量は初期化されない、個別音量は全て0|[FM][SSG][ADPCM][RHYTHM]<br>実質的に設定必須。<br>ADPCMはタイ・スラーの途中では変化させられない。<br>※指定可能範囲<br>　FM:-4～15 (Total Level=54～2)<br>　ADPCM:-4～251 (Level Control=0～255)|
 |q|0|[FM][SSG][ADPCM][RHYTHM]<br>
 |p|FM:3<br>ADPCM:3<br>RHYTHM:初期化されない|[FM][ADPCM][RHYTHM]<br>★RHYTHMは意図せず直前に再生した曲の影響を受けやすいので注意。|
 |l|24クロック分<br>(例:C128ならl8.、C96ならl4)|[FM][SSG][ADPCM][RHYTHM]<br>付点も指定可。|
