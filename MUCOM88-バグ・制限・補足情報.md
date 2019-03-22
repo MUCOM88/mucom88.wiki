@@ -157,7 +157,7 @@
 |項目|内容|
 |:-|:-|
 |補足|文字の区切りはカンマやスペースに限らず数字以外なら何でもいい。|
-|例|　@0<br>　7, 0<br>　31,18, 0, 6, 2,36, 0,10, 3<br>　31,14, 4, 6, 2,45, 0, 0, 3<br>　31,10, 4, 6, 2,18, 1, 0, 3<br>　31,10, 3, 6, 2, 0, 1, 0, 3　… OK<br><br>　@0<br>　7  0<br>　31 18  0  6  2 36  0 10  3<br>　31 14  4  6  2 45  0  0  3<br>　31 10  4  6  2 18  1  0  3<br>　31 10  3  6  2  0  1  0  3　… OK<br><br>xx@0<brxx7xx0<br>xx31x18xx0xx6xx2x36xx0x10xx3xx<br>xx31x14xx4xx6xx2x45xx0xx0xx3<br>xx31x10xx4xx6xx2x18xx1xx0xx3xx<br>xx31x10xx3xx6xx2xx0xx1xx0xx3xx … OK|
+|例|　@0<br>　7, 0<br>　31,18, 0, 6, 2,36, 0,10, 3<br>　31,14, 4, 6, 2,45, 0, 0, 3<br>　31,10, 4, 6, 2,18, 1, 0, 3<br>　31,10, 3, 6, 2, 0, 1, 0, 3　… OK<br><br>　@0<br>　7  0<br>　31 18  0  6  2 36  0 10  3<br>　31 14  4  6  2 45  0  0  3<br>　31 10  4  6  2 18  1  0  3<br>　31 10  3  6  2  0  1  0  3　… OK<br><br>xx@0<brxx7xx0<br>xx31x18xx0xx6xx2x36xx0x10xx3xx<br>xx31x14xx4xx6xx2x45xx0xx0xx3xx<br>xx31x10xx4xx6xx2x18xx1xx0xx3xx<br>xx31x10xx3xx6xx2xx0xx1xx0xx3xx … OK|
 <br>
 
 ### ■「R」：リバーブコマンドの補足
