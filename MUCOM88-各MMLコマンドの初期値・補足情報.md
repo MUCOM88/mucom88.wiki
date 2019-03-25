@@ -1,7 +1,7 @@
-本項目はMUCOM88 Ver.1.5(MUSICLALF Ver.1.0)、及びMUCOM88 Ver.1.7(MUSICLALF Ver.1.2)についてまとめた情報です。<br>
+本章はMUCOM88 Ver.1.5(MUSICLALF Ver.1.0)、及びMUCOM88 Ver.1.7(MUSICLALF Ver.1.2)についてまとめた情報です。<br>
 
 
-### 各MMLコマンドの初期値・補足情報
+## 各MMLコマンドの初期値・補足情報
 
 - OPEN MUCOM88公式の「[MMLリファレンス](https://github.com/onitama/mucom88/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)」を補う事を目的してまとめた情報になります。
 
