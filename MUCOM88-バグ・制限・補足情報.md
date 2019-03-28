@@ -195,7 +195,7 @@
 |例|「vm0 v245」… OK<br>「vm0 v246」… NG<br>「vm1 v246」… OK<br>「vm1 v251」… OK<br>「vm1 v252」… NG|
 
 ※ボリュームコマンドの指定可能範囲の詳細については「[MUCOM88 音量テーブル一覧](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E9%9F%B3%E9%87%8F%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%B8%80%E8%A6%A7)」を参照下さい。
-<br>
+<br><br>
 
 ### ■「T」：テンポコマンドの制限
 
