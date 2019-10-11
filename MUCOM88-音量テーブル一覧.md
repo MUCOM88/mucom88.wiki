@@ -1,4 +1,4 @@
-本ページの情報はMUCOM88 Ver.1.5(MUSICLALF Ver.1.0)、及びMUCOM88 Ver.1.7(MUSICLALF Ver.1.2)についてまとめた物です。
+本ページの情報はMUSICLALF Ver.1.0(MUCOM88 Ver.1.5)、MUSICLALF Ver.1.1(MUCOM88 Ver.1.6?)、及びMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)についてまとめた物です
 
 ## 音量テーブル一覧
 
