@@ -1,4 +1,4 @@
-本ページの情報は以下のソフトウェアについてまとめた物です。<br>
+本ページの以下のソフトウェアの情報はについてまとめた物です。<br>
 ・MUSICLALF Ver.1.0(MUCOM88 Ver.1.5)<br>
 ・MUSICLALF Ver.1.1(MUCOM88 Ver.1.6相当)<br>
 ・MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)<br>
