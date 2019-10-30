@@ -2,6 +2,7 @@
 ・MUSICLALF Ver.1.0(MUCOM88 Ver.1.5)<br>
 ・MUSICLALF Ver.1.1(MUCOM88 Ver.1.6相当)<br>
 ・MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)<br>
+・MUCOM88em 20191025 (Ver.0.20)<br>
 
 ## 音階テーブル一覧
 
