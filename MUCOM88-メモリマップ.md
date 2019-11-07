@@ -7,7 +7,6 @@
 ## メモリマップ(外部リンク)
 - [MUSICLALF Ver.1.0～1.2](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5-e7Flcc9qf5mHA0yZYCevdmtp5QDmjdfTo_xSKHoYvyPzPoI5Dg47CoHhZvlj56g5iRQi3OhDaFc/pubhtml)
 - [MUCOM88em 20191025 (Ver.0.20) (拡張メモリ対応MUCOM88)](https://docs.google.com/spreadsheets/d/e/2PACX-1vS4gerbpMWBsy9ZMGgTeNeIJ9sn_NAp1_Q2K3e71VzJQOazJo_zBVjlW3SWPZ7VS8an69lN2tho45SG/pubhtml)
-- [(参考)拡張メモリ非搭載機で32KBの曲バイナリデータを扱うためのメモリマップ案](https://docs.google.com/spreadsheets/d/e/2PACX-1vQVOnOsxq3lh7_vbMxCgxkuGCTTwkjPPpjBjAmj8JQKCX5TddL4b1CYj2e5tEo_kf8kUk7NMlKyNj0j/pubhtml?gid=0&single=true)
 
 
 ### 補足説明
