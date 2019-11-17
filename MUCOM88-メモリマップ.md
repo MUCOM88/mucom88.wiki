@@ -5,7 +5,7 @@
 ## メモリマップ(外部リンク)
 - [MUSICLALF Ver.1.0～1.2](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5-e7Flcc9qf5mHA0yZYCevdmtp5QDmjdfTo_xSKHoYvyPzPoI5Dg47CoHhZvlj56g5iRQi3OhDaFc/pubhtml)
 - [MUCOM88em 20191117 (Ver.0.30) (拡張メモリ対応MUCOM88)](https://docs.google.com/spreadsheets/d/e/2PACX-1vS4gerbpMWBsy9ZMGgTeNeIJ9sn_NAp1_Q2K3e71VzJQOazJo_zBVjlW3SWPZ7VS8an69lN2tho45SG/pubhtml)
-- [(参考)MUCOM88em 20191025 (Ver.0.20) (拡張メモリ対応MUCOM88)](https://docs.google.com/spreadsheets/d/e/2PACX-1vS8f_UmXlkQFll4WRdt_5xXLeqQ6LtFjdoj8ouwWxAZAeTEEQIHtT7Hju1CK-9UBFJ19ok_qBFAuvLR/pubhtml)
+- [MUCOM88em 20191025 (Ver.0.20) (拡張メモリ対応MUCOM88) (※参考)](https://docs.google.com/spreadsheets/d/e/2PACX-1vS8f_UmXlkQFll4WRdt_5xXLeqQ6LtFjdoj8ouwWxAZAeTEEQIHtT7Hju1CK-9UBFJ19ok_qBFAuvLR/pubhtml)
 
 
 ### 補足説明
