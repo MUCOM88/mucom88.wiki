@@ -1,7 +1,5 @@
 本ページの以下のソフトウェアの情報についてまとめた物です。<br>
-・MUSICLALF Ver.1.0(MUCOM88 Ver.1.5)<br>
-・MUSICLALF Ver.1.1(MUCOM88 Ver.1.6相当)<br>
-・MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)<br>
+・MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)<br>
 
 
 ## バグ・制限・補足情報
