@@ -1,7 +1,6 @@
 本ページの以下のソフトウェアの情報についてまとめた物です。<br>
-・MUSICLALF Ver.1.0(MUCOM88 Ver.1.5)<br>
-・MUSICLALF Ver.1.1(MUCOM88 Ver.1.6相当)<br>
-・MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)<br>
+・MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)<br>
+
 
 ## 曲バイナリデータ フォーマット(外部リンク)
 - [曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/e/2PACX-1vTi1AGJpc8IQhcwAgbm8m0XBgYxRaNXaCs4ZvrNUnz-GMyiDWnU7A3mMTr_h4boEcl2NHy8zfkZPW3q/pubhtml)
