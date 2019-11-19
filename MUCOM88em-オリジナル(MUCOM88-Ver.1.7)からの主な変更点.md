@@ -12,11 +12,20 @@
 
 - メモリマップの変更点。
 
-|対象領域<br>[モジュール名]|変更前の領域|変更後オ領域|備考|
+|対象領域<br>[モジュール名]|変更前|変更後|備考|
 |:-|:-|:-|:-|
-|曲バイナリデータ|MainRAM<br>$C200-E3FF|ERAM#0/0<br>$0000-7FFF||
-|FM音色エディタ<br>[kbd]|MainRAM<br>$4800-5AFF|ERAM#0/1<br>$4800-5AFF||
-|FMプリセット音色データ<br>[voice.dat]|MainRAM<br>$6000-7FFF|ERAM#0/1<br>$6000-7FFF||
+|MMLソース|MainRAM<br>$0000-7FFF<br>※$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]と領域と重複|MainRAM<br>$0000-7FFF||
+|FM音色エディタ<br>[kbd]|MainRAM<br>$4800-5AFF<br>※MMLソース領域と重複|ERAM#0/1<br>$4800-5AFF||
+|SSGプリセット音色データ<br>[ssgdat]|MainRAM<br>$5E00-5EFF<br>※MMLソース領域と重複|MainRAM<br>$BE00-BEFF||
+|FMプリセット音色データ<br>[voice.dat]|MainRAM<br>$6000-7FFF<br>※MMLソース領域と重複|ERAM#0/1<br>$6000-7FFF||
+
+|曲バイナリデータ|MainRAM<br>$C200-E3FF<br>※$DE00以降は演奏モニタ[smon]、及びPCMデータアドレス情報と領域が重複|ERAM#0/0<br>$0000-7FFF|領域サイズが約8.5KBから32KBに増量|
+|演奏モニタ<br>[smon]|MainRAM<br>$DE00-E2FF<br>※曲バイナリデータ領域と重複|MainRAM<br>$DE00-E2FF||
+|PCMデータアドレス情報|MainRAM<br>$E300-E3FF<br>※曲バイナリデータ領域と重複|MainRAM<br>$E300-E3FF||
+
 |N88BASIC拡張<br>[expand]|MainRAM<br>$AB00-AFFF|MainRAM<br>$B800-BDFF||
-|SSGプリセット音色データ<br>[ssgdat]|MainRAM<br>$5E00-5EFF|MainRAM<br>$BE00-BEFF||
 |演奏ルーチン<br>[music]|Main<br>$B000-C1FF|MainlRAM<br>$C000-D1FF||
+
+
+
+
