@@ -12,20 +12,14 @@
 
 - メモリマップの変更点。
 
-|対象領域<br>[モジュール名]|変更前|変更後|備考|
-|:-|:-|:-|:-|
-|MMLソース|MainRAM<br>$0000-7FFF<br>※$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]と領域と重複|MainRAM<br>$0000-7FFF||
-|FM音色エディタ<br>[kbd]|MainRAM<br>$4800-5AFF<br>※MMLソース領域と重複|ERAM#0/1<br>$4800-5AFF||
-|SSGプリセット音色データ<br>[ssgdat]|MainRAM<br>$5E00-5EFF<br>※MMLソース領域と重複|MainRAM<br>$BE00-BEFF||
-|FMプリセット音色データ<br>[voice.dat]|MainRAM<br>$6000-7FFF<br>※MMLソース領域と重複|ERAM#0/1<br>$6000-7FFF||
-
-|曲バイナリデータ|MainRAM<br>$C200-E3FF<br>※$DE00以降は演奏モニタ[smon]、及びPCMデータアドレス情報と領域が重複|ERAM#0/0<br>$0000-7FFF|領域サイズが約8.5KBから32KBに増量|
-|演奏モニタ<br>[smon]|MainRAM<br>$DE00-E2FF<br>※曲バイナリデータ領域と重複|MainRAM<br>$DE00-E2FF||
-|PCMデータアドレス情報|MainRAM<br>$E300-E3FF<br>※曲バイナリデータ領域と重複|MainRAM<br>$E300-E3FF||
-
-|N88BASIC拡張<br>[expand]|MainRAM<br>$AB00-AFFF|MainRAM<br>$B800-BDFF||
-|演奏ルーチン<br>[music]|Main<br>$B000-C1FF|MainlRAM<br>$C000-D1FF||
-
-
-
-
+|対象領域<br>[モジュール名]|変更前|変更後|
+|:-|:-|:-|
+|MMLソース|MainRAM $0000-7FFF<br>※$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]と領域と重複|MainRAM $0000-7FFF<br>安全に32KBをフルに使用可能に|
+|FM音色エディタ<br>[kbd]|MainRAM $4800-5AFF<br>※MMLソース領域と重複|ERAM#0/1 $4800-5AFF<br>領域が破壊される危険性を解消|
+|SSGプリセット音色データ<br>[ssgdat]|MainRAM $5E00-5EFF<br>※MMLソース領域と重複|MainRAM $BE00-BEFF<br>領域が破壊される危険性を解消|
+|FMプリセット音色データ<br>[voice.dat]|MainRAM $6000-7FFF<br>※MMLソース領域と重複|ERAM#0/1 $6000-7FFF<br>領域が破壊される危険性を解消|
+|曲バイナリデータ|MainRAM $C200-E3FF<br>※$DE00以降は演奏モニタ[smon]、及びPCMデータアドレス情報と領域が重複|ERAM#0/0 $0000-7FFF<br>領域サイズが約8.5KBから32KBに増量、かつ安全に使用可能に|
+|演奏モニタ<br>[smon]|MainRAM $DE00-E2FF<br>※曲バイナリデータ領域と重複|MainRAM $DE00-E2FF<br>領域が破壊される危険性を解消|
+|PCMデータアドレス情報|MainRAM $E300-E3FF<br>※曲バイナリデータ領域と重複|MainRAM $E300-E3FF<br>領域が破壊される危険性を解消|
+|N88BASIC拡張<br>[expand]|MainRAM $AB00-AFFF|MainRAM $B800-BDFF|
+|演奏ルーチン<br>[music]|Main $B000-C1FF|MainlRAM $C000-D1FF|
