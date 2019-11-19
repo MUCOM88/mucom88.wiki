@@ -23,8 +23,7 @@
 |曲バイナリデータ|MainRAM $C200-E3FF<br>$DE00以降は演奏モニタ[smon]、及びPCMデータアドレス情報と領域が重複|ERAM#0/0 $0000-7FFF<br>領域サイズを約8.5KBから32KBに増量、かつ安全に使用可能に|
 |演奏モニタ<br>[smon]|MainRAM $DE00-E2FF<br>曲バイナリデータ領域と重複|MainRAM $DE00-E2FF<br>領域が破壊される危険性を解消|
 |PCMデータアドレス情報|MainRAM $E300-E3FF<br>曲バイナリデータ領域と重複|MainRAM $E300-E3FF<br>領域が破壊される危険性を解消|
-|コマンド処理・コンパイラ<br>[muc88]|MainRAM $9600-AAFF|MainRAm $9600-AAFF<br>$B7FFまで拡張可能|
+|コマンド処理・コンパイラ<br>[muc88]|MainRAM $9600-AAFF|MainRAm $9600-AAFF<br>$B7FFまで拡張可能に|
 |N88BASIC拡張<br>[expand]|MainRAM $AB00-AFFF|MainRAM $B800-BDFF|
-|演奏ルーチン<br>[music]|Main $B000-C1FF|MainlRAM $C000-D1FF<br>$DDFFまで拡張可能|
-
+|演奏ルーチン<br>[music]|Main $B000-C1FF|MainlRAM $C000-D1FF<br>$DDFFまで拡張可能に|
 
