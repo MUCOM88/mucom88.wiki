@@ -4,6 +4,7 @@
 
 
 
+
 ## オリジナル(MUSICLALF Ver.1.2)からの主な変更点
 
 - MUCOM88 Extendead Memory Edition (以下MUCOM88em)は、MUSICLALF Ver.1.2をPC-8801シリーズの拡張メモリ(64KB以上)に対応させた改良バージョンです。<br><主な特徴><br>
