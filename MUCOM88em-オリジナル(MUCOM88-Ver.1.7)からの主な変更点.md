@@ -12,6 +12,11 @@
 
 - メモリマップの変更点。
 
-|対象モジュール/領域|変更前の領域|変更後オ領域|備考|
+|対象領域<br>[モジュール]|変更前の領域|変更後オ領域|備考|
 |:-|:-|:-|:-|
 |曲バイナリデータ|MainRAM $C200-E3FF|ERAM#0/0 $0000-7FFF||
+|FM音色エディタ<br>[kbd]|MainRAM $4800-5AFF|ERAM#0/1 $4800-5AFF||
+|FMプリセット音色データ<br>[voice.dat]|MainRAM $6000-7FFF|ERAM#0/1 $6000-7FFF||
+|N88BASIC拡張<br>[expand]|MainRAM $AB00-AFFF|MainRAM $B800-BDFF||
+|SSGプリセット音色データ<br>[ssgdat]|MainRAM $5E00-5EFF|MainRAM $BE00-BEFF||
+|演奏ルーチン<br>[music]|Main $B000-C1FF|MainlRAM $C000-D1FF||
