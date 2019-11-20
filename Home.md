@@ -7,5 +7,5 @@
 MUCOM88emはMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をベースに拡張メモリに対応させた改良バージョンになります。<br>
 特に断りが無い場合、仕様はMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)の準じます。
 
-### [[Download] MUCOM88em 20191117 (最新版)](https://github.com/MUCOM88/mucom88/releases/download/20191117/mucom88em_20191117.zip)
+### [***[Download]*** MUCOM88em 20191117 (最新版)](https://github.com/MUCOM88/mucom88/releases/download/20191117/mucom88em_20191117.zip)
 
