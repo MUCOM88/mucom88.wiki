@@ -1,0 +1,1 @@
+MUCOM88 Copyright 1987-2019(C) Yuzo Koshiro 
