@@ -1,4 +1,5 @@
-ここでは古代祐三氏のPC-8801用サウンドドライバ「MUCOM88」の拡張メモリ対応版「**MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)」、及びMUCOM88の各種解析情報を提供しています。<br>
+MUOM88は、古代祐三氏によって開発・発表されたNEC PC-8801プラットフォーム用のMML形式による音楽作成ツール、及び再生用のプログラム(サウンドドライバ)環境です。
+ここではMUCOM88の拡張メモリ対応版「**MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)」、及びMUCOM88の各種解析情報を提供しています。<br>
 本流は以下のページを参照してください。
 
 - [OPEN MUCOM88 公式](https://github.com/onitama/mucom88/wiki)<br>
