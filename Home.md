@@ -1,7 +1,7 @@
 ここでは古代祐三氏のPC-8801用サウンドドライバ「MUCOM88」の拡張メモリ対応版「MUCOM88 Extended Memory Edition (以下MUCOM88em)」、及びMUCOM88の各種解析情報を提供しています。<br>
 本流は以下のリポジトリを参照してください。
 
-* [OPEN MUCOM88公式](https://github.com/onitama/mucom88/)
+* [OPEN MUCOM88公式](https://github.com/onitama/mucom88/wiki)
 <br>
 
 MUCOM88emはMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をベースに拡張メモリに対応させた改良バージョンになります。<br>
