@@ -1,6 +1,6 @@
 本ページの以下のソフトウェアの情報についてまとめた物です。<br>
 ・MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)<br>
-・MUCOM88em 20191117 (Ver.0.30) ※拡張メモリ対応版
+・MUCOM88em 20191117 (Ver.0.30)
 
 ## メモリマップ(外部リンク)
 - [MUSICLALF Ver.1.0～1.2](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5-e7Flcc9qf5mHA0yZYCevdmtp5QDmjdfTo_xSKHoYvyPzPoI5Dg47CoHhZvlj56g5iRQi3OhDaFc/pubhtml)
