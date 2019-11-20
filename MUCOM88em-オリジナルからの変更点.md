@@ -26,7 +26,7 @@
 
 |対象領域<br>[モジュール名]|変更前<br>(MUSICLALF Ver.1.2)|変更後<br>(MUCOM88em 20191117)|
 |:-|:-|:-|
-|MMLソース|MainRAM $0000-7FFF<br>$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]の領域と重複|MainRAM $0000-7FFF<br>安全に32KBをフルに使用可能に|
+|MMLソース|MainRAM $0000-7FFF<br>$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]の領域と重複|MainRAM $0000-7FFF<br>32KBの領域をフルで安全に使用可能に|
 |FM音色エディタ<br>[kbd]|MainRAM $4800-5AFF<br>MMLソース領域と重複|ERAM#0/1 $4800-5AFF<br>領域が破壊される危険性を解消|
 |SSGプリセット音色データ<br>[ssgdat]|MainRAM $5E00-5EFF<br>MMLソース領域と重複|MainRAM $BE00-BEFF<br>領域が破壊される危険性を解消|
 |FMプリセット音色データ<br>[voice.dat]|MainRAM $6000-7FFF<br>MMLソース領域と重複|ERAM#0/1 $6000-7FFF<br>領域が破壊される危険性を解消|
