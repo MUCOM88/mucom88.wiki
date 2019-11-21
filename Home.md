@@ -4,7 +4,7 @@ MUOM88は、1987年より古代祐三氏によって開発・発表されたNEC 
 
 本流は以下のページを参照してください。
 
-- [OPEN MUCOM88 公式](https://github.com/onitama/mucom88/wiki)<br>
+- [OPEN MUCOM88 Wiki](https://github.com/onitama/mucom88/wiki)<br>
 - [OPEN MUCOM PROJECT (株式会社エインシャント様)](https://www.ancient.co.jp/~mucom88/)<br><br>
 
 
