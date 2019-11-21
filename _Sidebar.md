@@ -2,7 +2,8 @@
 
 ***
 
-[**Home**](https://github.com/MUCOM88/mucom88/wiki)<br>
+[**MUOOM88em Wiki Top**](https://github.com/MUCOM88/mucom88/wiki)<br>
+
 [**MUCOM88em オリジナルからの変更点**](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%89%E6%9B%B4%E7%82%B9)<br>
 [**MUCOM88／MUCOM88em メモリマップ**](https://github.com/MUCOM88/mucom88/wiki/MUCOM88%EF%BC%8FMUCOM88em-%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)<br>
 [**MUCOM88 曲バイナリデータ フォーマット**](https://github.com/MUCOM88/mucom88/wiki/MUCOM88-%E6%9B%B2%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%87%E3%83%BC%E3%82%BF-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)<br>
