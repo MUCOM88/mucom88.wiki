@@ -6,8 +6,8 @@ MUOM88は、1987年より古代祐三氏によって開発・発表されたNEC 
 
 本流は以下のページを参照してください。
 
-- [OPEN MUCOM PROJECT (株式会社エインシャント様)](https://www.ancient.co.jp/~mucom88/)<br><br>
-- [OPEN MUCOM88 Wiki (onionsoftware/おにたま様)](https://github.com/onitama/mucom88/wiki)<br>
+- [OPEN MUCOM PROJECT (株式会社エインシャント様)](https://www.ancient.co.jp/~mucom88/)<br>
+- [OPEN MUCOM88 Wiki (onionsoftware/おにたま様)](https://github.com/onitama/mucom88/wiki)<br><br>
 
 
 **MUCOM88em**はMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をベースに拡張メモリに対応させた改良バージョンになります。<br>
