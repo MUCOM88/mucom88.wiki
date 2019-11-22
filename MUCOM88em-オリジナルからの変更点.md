@@ -1,5 +1,5 @@
 本ページは以下のソフトウェアの情報についてまとめた物です。<br>
-・MUCOM88em 20191117 (Ver.0.30)<br>
+・MUCOM88em 20191117 (Ver.0.30)<br><br>
 
 
 ## MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)からの主な変更点
