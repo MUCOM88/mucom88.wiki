@@ -1,10 +1,10 @@
 本ページは以下のソフトウェアの情報についてまとめた物です。<br>
-・MUCOM88em 20191117 (Ver.0.30)<br><br>
+・MUCOM88em 20191117 (Ver.0.30)<br>
 
 
 ## MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)からの主な変更点
 
-- **MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)は、MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をPC-8801シリーズの拡張メモリ(要64KB以上)に対応させた改良バージョンです。<br>
+- **MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)は、MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をPC-8801シリーズの拡張メモリ(要64KB以上)に対応させた改良バージョンです。<br><br>
 <主な特徴><br>
     - コンパイル・演奏可能な曲バイナリデータの最大サイズ**32KB**(従来は約8.5KB)。
     - 各機能のメモリ使用領域重複に起因する問題の解消により安全性が向上。
