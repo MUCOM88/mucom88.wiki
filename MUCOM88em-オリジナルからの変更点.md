@@ -39,7 +39,8 @@
 |PCMデータアドレス情報|MainRAM $E300-E3FF<br>曲バイナリデータ領域と重複|MainRAM $E300-E3FF<br>領域が破壊される危険性を解消|
 |コマンド処理・コンパイラ<br>[muc88]|MainRAM $9600-AAFF|MainRAM $9600-AAFF<br>$B7FFまで拡張可能に|
 |N88BASIC拡張<br>[expand]|MainRAM $AB00-AFFF|MainRAM $B800-BDFF|
-|演奏ルーチン<br>[music]|Main $B000-C1FF|MainRAM $C000-D1FF<br>$DDFFまで拡張可能に|
+|演奏ルーチン<br>[music]|MainRAM
+ $B000-C1FF|MainRAM $C000-D1FF<br>$DDFFまで拡張可能に|
 |ワークエリア(FM音色処理用)|(無し)|MainRAM $BF00-BF4F<br>FMプリセット音色の@0・@1が破壊される問題への対応、及び拡張メモリに移動させたFMプリセット音色データを円滑にコンパイル処理する為に新設したワークエリア|
 |一時退避領域(FM音色エディタ起動用)|(無し)|ERAM#0/1 $0000-1FFF<br>FM音色エディタ[kbd]を起動する際に使用する領域。FMプリセット音色データを一時的にメインメモリに移動させるため、移動先の内容を一時的に退避させる場所。|
 
