@@ -2,7 +2,7 @@
 ・MUCOM88em 20191117 (Ver.0.30)<br>
 
 
-## MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)からの主な変更点
+## MUSICLALF Ver.1.2からの主な変更点
 
 - **MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)は、MUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をPC-8801シリーズの拡張メモリ(要64KB以上)に対応させた改良バージョンです。<br><br>
 <主な特徴><br>
