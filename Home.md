@@ -4,7 +4,7 @@ MUOM88は、1987年より古代祐三氏によって開発・発表されたNEC 
 
 ここではMUCOM88の拡張メモリ対応版「**MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)」の開発と公開、及びMUCOM88の各種解析情報を提供しています。<br>
 
-本流は以下のページを参照してください。
+本流は以下の公式ページを参照してください。
 
 - [OPEN MUCOM PROJECT (株式会社エインシャント様)](https://www.ancient.co.jp/~mucom88/)<br>
 - [OPEN MUCOM88 Wiki (ONION software/おにたま様)](https://github.com/onitama/mucom88/wiki)<br><br>
