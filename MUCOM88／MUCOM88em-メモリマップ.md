@@ -1,6 +1,6 @@
 本ページは以下のソフトウェアの情報についてまとめた物です。<br>
-・MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)<br>
-・MUCOM88em 20191117 (Ver.0.30)
+ - MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)<br>
+ - MUCOM88em 20191117 (Ver.0.30)
 
 ## メモリマップ(外部リンク)
 従来のMUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)とMUCOM88em 201117(Ver.0.30)ではメモリ配置が大きく異なるため、個別の資料として掲載しています。
