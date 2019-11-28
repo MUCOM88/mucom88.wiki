@@ -3,7 +3,7 @@
  - MUCOM88em 20191117 (Ver.0.30)
 
 ## メモリマップ(外部リンク)
-従来のMUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)とMUCOM88em 201117(Ver.0.30)ではメモリ配置が大きく異なるため、個別の資料として掲載しています。
+MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)とMUCOM88em 201117(Ver.0.30)ではメモリ配置が大きく異なるため、個別の資料として掲載しています。
 - [MUSICLALF Ver.1.0～1.2](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5-e7Flcc9qf5mHA0yZYCevdmtp5QDmjdfTo_xSKHoYvyPzPoI5Dg47CoHhZvlj56g5iRQi3OhDaFc/pubhtml)
 - [MUCOM88em 20191117 (Ver.0.30)](https://docs.google.com/spreadsheets/d/e/2PACX-1vS4gerbpMWBsy9ZMGgTeNeIJ9sn_NAp1_Q2K3e71VzJQOazJo_zBVjlW3SWPZ7VS8an69lN2tho45SG/pubhtml)
 
