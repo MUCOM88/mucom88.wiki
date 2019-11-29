@@ -3,7 +3,7 @@
 
 ## MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)のバージョン間の差異について
 
- - MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)の３バージョン間の差異についての情報です。
+ - MUSICLALF Ver.1.0～1.2(MUCOM88 Ver.1.5～1.7)の３つのバージョンの差異についてまとめた情報です。
  - MUCOM88em 20191117(Ver.0.30)については[「MUCOM88em オリジナルからの変更点」](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%89%E6%9B%B4%E7%82%B9)を参照して下さい。
 
 ### MUSICLALF Ver.1.0→1.1(MUCOM88 Ver.1.5→1.6相当)の変更点
