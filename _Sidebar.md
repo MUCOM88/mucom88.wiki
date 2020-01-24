@@ -14,7 +14,7 @@
 [**MUCOM88em メモリマップ**](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)<br>
 
 ***
-### [MUCOM88em Download](https://github.com/MUCOM88/mucom88/releases/download/20191117/mucom88em_20191117.zip)
+### [MUCOM88em Download](https://onitama.tv/alphados/)
 ***
 [**MUCOM88em リポジトリ**](https://github.com/MUCOM88/mucom88)
 
