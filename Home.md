@@ -2,7 +2,7 @@
 
 MUOM88は、1987年より古代祐三氏によって開発・発表されたNEC PC-8801プラットフォーム用のMML形式による音楽作成ツール、及び再生用のプログラム(サウンドドライバ)環境です。<br>
 
-ここではMUCOM88の拡張メモリ対応版「**MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)」の開発と公開、及びMUCOM88の各種解析情報を提供しています。<br>
+ここではMUCOM88の拡張メモリ対応版「**MUCOM88 Extended Memory Edition** (以下**MUCOM88em**)」の公開、及びMUCOM88の各種解析情報を提供しています。<br>
 
 本流は以下の公式ページを参照してください。
 
