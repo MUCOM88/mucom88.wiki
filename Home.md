@@ -13,4 +13,4 @@ MUOM88は、1987年より古代祐三氏によって開発・発表されたNEC 
 **MUCOM88em**はMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)をベースに拡張メモリに対応させた改良バージョンになります。<br>
 特に断りが無い場合、基本仕様はMUSICLALF Ver.1.2(MUCOM88 Ver.1.7)に準じます。
 
-### [[最新版ダウンロード] MUCOM88em Ver.1.00](https://onitama.tv/alphados/)
+### [[最新版ダウンロード] MUCOM88em Ver.1.00 (2020/01/24 update)](https://onitama.tv/alphados/)
