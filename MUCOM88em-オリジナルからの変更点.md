@@ -26,7 +26,7 @@
 ### モジュールの修正 ###
 - MUCOM88emを構成する各モジュールの主な修正内容です。
 
-|対象領域<br>[モジュール名]|変更内容<br>(MUSICLALF Ver.1.2→MUCOM88em 20191117)|
+|対象領域<br>[モジュール名]|変更内容<br>(MUSICLALF Ver.1.2→MUCOM88em Ver.1.00)|
 |:-|:-|
 |サウンドボード2用ADPCMデータ 読込ルーチン<br>[pcmldr]|モジュール冒頭に拡張メモリ搭載チェック処理を追加|
 |FM音源ボード種別チェック<br>[setup]|(変更無し)|
@@ -47,7 +47,7 @@
 - 特に記載していない領域・モジュールについては従来通りです。<br>
 - メモリマップの詳細は「[MUCOM88em メモリマップ](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)」を参照して下さい。
 
-|対象領域<br>[モジュール名]|変更前<br>(MUSICLALF Ver.1.2)|変更後<br>(MUCOM88em 20191117)|
+|対象領域<br>[モジュール名]|変更前<br>(MUSICLALF Ver.1.2)|変更後<br>(MUCOM88em Ver.1.00)|
 |:-|:-|:-|
 |MMLソース|MainRAM $0000-7FFF<br>$4800以降はFM音色エディタ[kbd]、SSGプリセット音色データ[ssgdat]、及びFMプリセット音色データ[voice.dat]の領域と重複|MainRAM $0000-7FFF<br>32KBの領域をフルで安全に使用可能に|
 |FM音色エディタ<br>[kbd]|MainRAM $4800-5AFF<br>MMLソース領域と重複|ERAM#0/1 $4800-5AFF<br>領域が破壊される危険性を解消|
@@ -66,7 +66,7 @@
 ### モジュールのロード処理の変更
 - システム起動時のモジュールのロード処理で変更となっている部分です。
 
-|対象領域<br>[モジュール名]|変更前<br>(MUSICLALF Ver.1.2)|変更後<br>(MUCOM88em 20191117)|
+|対象領域<br>[モジュール名]|変更前<br>(MUSICLALF Ver.1.2)|変更後<br>(MUCOM88em Ver.1.00)|
 |:-|:-|:-|
 |FM音色エディタ<br>[kbd]|MainRAMの$4800～にmlf88にてロード|ERAM#0/1の$4800～にmlf88にてロード|
 |FMプリセット音色データ<br>[voice.dat]|MainRAMの$6000～にmlf88にてロード|ERAM#0/1の$6000～にmlf88にてロード|
