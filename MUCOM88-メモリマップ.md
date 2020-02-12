@@ -4,7 +4,7 @@
 ## メモリマップ(外部リンク)
 - [MUSICLALF Ver.1.0～1.2 メモリマップ](https://docs.google.com/spreadsheets/d/e/2PACX-1vS5-e7Flcc9qf5mHA0yZYCevdmtp5QDmjdfTo_xSKHoYvyPzPoI5Dg47CoHhZvlj56g5iRQi3OhDaFc/pubhtml)
 
-※MUCOM88emのメモリマップは「[MUCOM88em メモリマップ](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)」を参照して下さい。<br>
+※MUCOM88emのメモリマップは「[MUCOM88em Ver.1.00 メモリマップ](https://github.com/MUCOM88/mucom88/wiki/MUCOM88em-%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)」を参照して下さい。<br>
 ### 補足
 - メモリマップシート
     - 青のセルはシステム領域です。<br>
