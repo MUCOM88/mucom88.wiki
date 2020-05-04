@@ -1,6 +1,5 @@
 本ページは以下のソフトウェアの情報についてまとめた物です。<br>
- - MUCOM88em Ver.1.00
- - MUCOM88em Ver.1.01
+ - MUCOM88em Ver.1.00/1.01
 
 ## メモリマップ(外部リンク)
 - [MUCOM88em Ver.1.00 メモリマップ](https://docs.google.com/spreadsheets/d/e/2PACX-1vTKJ4k_tyhEFgX0FbMlxetc-5MQA-5Rvum4qy1n4hgHfbACd_uqh_Cb05mOxkeqKB--bmeH8Yvo_HLX/pubhtml)
