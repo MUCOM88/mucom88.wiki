@@ -1,6 +1,6 @@
 本ページは以下のソフトウェアの情報についてまとめた物です。<br>
- - MUCOM88em Ver.1.00<br>
-
+ - MUCOM88em Ver.1.00
+ - MUCOM88em Ver.1.01<br>
 
 ## MUSICLALF Ver.1.2からの主な変更点
 
