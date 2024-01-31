@@ -7,7 +7,7 @@
 
 ## 各MMLコマンドの初期値・補足情報
 
-- OPEN MUCOM88公式の「[MMLリファレンス](https://github.com/onitama/mucom88em/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)」を補う事を目的としてまとめた情報になります。
+- OPEN MUCOM88公式の「[MMLリファレンス](https://github.com/onitama/mucom88/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)」を補う事を目的としてまとめた情報になります。
 
 - MMLコマンドのバグや制限に関する情報については「[MUCOM88 バグ・制限・補足情報](https://github.com/MUCOM88/mucom88em/wiki/MUCOM88-%E3%83%90%E3%82%B0%E3%83%BB%E5%88%B6%E9%99%90%E3%83%BB%E8%A3%9C%E8%B6%B3%E6%83%85%E5%A0%B1)」のページを参照下さい。
 
