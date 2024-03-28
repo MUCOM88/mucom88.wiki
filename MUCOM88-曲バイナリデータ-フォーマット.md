@@ -6,7 +6,8 @@
 ## 曲バイナリデータ フォーマット(外部リンク)
 - [MUCOM88 曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/e/2PACX-1vTi1AGJpc8IQhcwAgbm8m0XBgYxRaNXaCs4ZvrNUnz-GMyiDWnU7A3mMTr_h4boEcl2NHy8zfkZPW3q/pubhtml)
 
-以下、参考までに類似ドライバの情報になります。
+
+※以下、参考までに類似ドライバの情報になります。
 
 - [Ys1(PC88) 曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/14QZDhzphUnS0-tO3wcmZQp1JdlnEtSRc7tJraZFkjag/edit?usp=sharing)
 - [Ys2(PC88) 曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/12mtmFEki2AaanKItIgiOJIBdcWYufJvJRX3zPKl9bFI/edit?usp=sharing)
