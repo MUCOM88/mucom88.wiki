@@ -4,4 +4,4 @@
 
 
 ## 曲バイナリデータ フォーマット(外部リンク)
-- [曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/e/2PACX-1vTi1AGJpc8IQhcwAgbm8m0XBgYxRaNXaCs4ZvrNUnz-GMyiDWnU7A3mMTr_h4boEcl2NHy8zfkZPW3q/pubhtml)
+- [MUCOM88 曲バイナリデータ フォーマット](https://docs.google.com/spreadsheets/d/e/2PACX-1vTi1AGJpc8IQhcwAgbm8m0XBgYxRaNXaCs4ZvrNUnz-GMyiDWnU7A3mMTr_h4boEcl2NHy8zfkZPW3q/pubhtml)
